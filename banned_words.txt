@@ -1,0 +1,3 @@
+# One banned word or phrase per line.
+# Replace these examples with the restricted terms specified by your instructor.
+# Lines beginning with # are ignored.
